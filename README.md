@@ -1,6 +1,6 @@
 # 隐身鱼
 
-Windows 10 / 11 桌面工具，适用于普通的、可以移动的应用窗口。双击根目录里的 **HoverFin.exe** 即可运行。无需安装，使用系统的 .NET Framework 4.8。
+Windows 10 / 11 桌面工具，适用于普通的、可以移动的应用窗口。双击根目录里的 **[HoverFin.exe](https://github.com/126694/HoverFin/releases/tag/v1.0.0)** 即可运行。无需安装，使用系统的 .NET Framework 4.8。
 
 ## 第一次使用
 
